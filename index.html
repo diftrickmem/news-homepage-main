@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | News homepage</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script defer src="./Scripts/main.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="content">
+        <nav class="nav">
+          <img class="nav__logo" src="./assets/images/logo.svg" alt="logo" />
+          <img class="nav__menu" id="menu-open" src="./assets/images/icon-menu.svg" alt="menu" />
+          <div class="overlay hidden" id="overlay"></div>
+          <ul id="nav-menu" class="nav__list hidden">            
+          <img class="menu-close hidden" id="menu-close" src="./assets/images/icon-menu-close.svg" alt="close">
+            <li>Home</li>
+            <li>New</li>
+            <li>Popular</li>
+            <li>Trending</li>
+            <li>Categories</li>
+          </ul>
+        </nav>
+
+        <section class="main-news"> 
+          <picture>
+            <img
+              class="main-news__image"
+              src="./assets/images/image-web-3-mobile.jpg"
+              alt=""
+            />
+          </picture>
+          <h1 class="main-news__title">The Bright Future of Web 3.0?</h1>
+
+          <p class="main-news__about">
+            We dive into the next evolution of the web that claims to put the
+            power of the platforms back into the hands of the people. But is it
+            really fulfilling its promise?
+          </p>
+
+          <a class="main-news__more" href="">Read more</a>
+        </section>
+
+        <section class="new-news">
+          <h2 class="new-news__title">New</h2>
+
+          <article class="new-news__article">
+            <a class="new-news__ref" href="">Hydrogen VS Electric Cars</a>
+            <p class="new-news__about">
+              Will hydrogen-fueled cars ever catch up to EVs?
+            </p>
+          </article>
+          <article class="new-news__article">
+            <a class="new-news__ref" href=""> The Downsides of AI Artistry </a>
+            <p class="new-news__about">
+              What are the possible adverse effects of on-demand AI image
+              generation?
+            </p>
+          </article>
+          <article class="new-news__article">
+            <a class="new-news__ref" href="">Is VC Funding Drying Up?</a>
+            <p class="new-news__about">
+              Private funding by VC firms is down 50% YOY. We take a look at
+              what that means.
+            </p>
+          </article>
+        </section>
+
+        <section class="list-news">
+          <article class="list-news__item">
+            <img
+              class="list-news__image"
+              src="./assets/images/image-retro-pcs.jpg"
+              alt="retro pc"
+            />
+            <div class="list-news__article">
+              <h2 class="list-news__numb">01</h2>
+              <h3 class="list-news__name">Reviving Retro PCs</h3>
+              <p class="list-news__about">
+                What happens when old PCs are given modern upgrades?
+              </p>
+            </div>
+          </article>
+          <article class="list-news__item">
+            <img
+              class="list-news__image"
+              src="./assets/images/image-top-laptops.jpg"
+              alt="laptops"
+            />
+            <div class="list-news__article">
+              <h2 class="list-news__numb">02</h2>
+              <h3 class="list-news__name">Top 10 Laptops of 2022</h3>
+              <p class="list-news__about">
+                Our best picks for various needs and budgets.
+              </p>
+            </div>
+          </article>
+          <article class="list-news__item">
+            <img
+              class="list-news__image"
+              src="./assets/images/image-gaming-growth.jpg"
+              alt="Gaming"
+            />
+            <div class="list-news__article">
+              <h2 class="list-news__numb">03</h2>
+              <h3 class="list-news__name">The Growth of Gaming</h3>
+              <p class="list-news__about">
+                How the pandemic has sparked fresh opportunities.
+              </p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

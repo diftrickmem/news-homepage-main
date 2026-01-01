@@ -1,0 +1,273 @@
+@font-face {
+    font-family: "Inter", sans-serif;
+    src: url(/assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+    gap: 2em;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9375em;
+    color: hsl(236, 13%, 42%);
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__logo {
+    width: 12%;
+}
+
+.nav__menu {
+    width: 10%;
+}
+
+.main-news {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.main-news__image {
+    width: 100%;
+}
+
+.main-news__title {
+    line-height: 100%;
+    font-size: 2.5em;
+    font-weight: 800;
+    color: hsl(240, 100%, 5%);
+}
+
+.main-news__more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: hsl(240, 100%, 5%);
+    font-weight: 700;
+    font-size: 0.9375em;
+    letter-spacing: 0.4em;
+    height: 4em;
+    width: 60%;
+    background-color: hsl(5, 85%, 63%);
+}
+
+.new-news {
+    background-color: hsl(240, 100%, 5%);
+    color: hsl(36, 100%, 99%);
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.new-news__title {
+    font-size: 2em;
+    color: hsl(35, 77%, 62%);
+}
+
+.new-news__article {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5em;
+    padding-bottom: 10%;
+    border-bottom: 1px solid hsl(233, 8%, 79%);
+}
+
+.new-news__article:last-child {
+    border: none;
+}
+
+.new-news__ref {
+    font-size: 1.25em;
+    text-decoration: none;
+    color: hsl(36, 100%, 99%);
+}
+
+.new-news__about {
+    color: hsl(233, 8%, 79%);
+}
+
+.list-news {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.list-news__item {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+
+.list-news__image {
+    width: 30%;
+}
+
+.list-news__article {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+}
+
+.list-news__numb {
+    color: hsl(35, 77%, 62%);
+    font-size: 2em;
+}
+
+.list-news__name {
+    color: hsl(240, 100%, 5%);
+}
+
+/* Стилі для мобільного меню */
+@media (max-width: 47.9em) {
+    .nav__list {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 70%;
+        background-color: white;
+        z-index: 1000;
+        padding: 100px 30px;
+        flex-direction: column;
+        gap: 2rem;
+        list-style: none;
+    }
+
+    /* Показуємо список, коли прибираємо клас hidden */
+    .nav__list:not(.hidden) {
+        display: flex;
+    }
+
+    .menu-close {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        cursor: pointer;
+        width: 30px;
+    }
+
+    .nav__list li {
+        font-size: 1.2rem;
+        color: hsl(240, 100%, 5%);
+        font-weight: 400;
+    }
+
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
+}
+
+@media (min-width: 48em) {
+
+    main{
+        justify-content: center;
+        align-items: center;
+    }
+    .content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: 'block1 block1''block2 block3''block4 block4';
+        max-width: 80%;
+        padding: 2%;
+    }
+
+    .nav {
+        grid-area: block1;
+    }
+    .nav__logo{
+        width: 5%;
+    }
+
+    .nav__menu {
+        display: none;
+    }
+
+    .nav__list.hidden{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 50%;
+        gap: 1em;
+        list-style-type: none;
+    }
+
+    .main-news {
+        grid-area: block2;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 'img img' 'title about' 'title more';
+    }
+
+    .main-news__image{
+        grid-area: img;
+        width: 200%;
+        height: 20em;
+        object-fit: cover;
+    }
+
+    .main-news__title{
+        grid-area: title;
+    }
+
+    .main-news__about{
+        grid-area: about;
+    }
+
+    .main-news__more{
+        grid-area: more;
+    }
+
+    .new-news {
+        grid-area: block3;
+    }
+
+    .list-news {
+        grid-area: block4;
+        flex-direction: row;
+    }
+    .list-news__image{
+        width: 40%;
+    }
+}
+
+.hidden {
+    display: none;
+}
